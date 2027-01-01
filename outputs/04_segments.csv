@@ -1,0 +1,5 @@
+risk_factors,episodes,pct_of_episodes,drop_off_episodes,drop_off_pct,pct_of_all_drop_off,avg_watch_pct
+0,10329,32.4,0,0.0,0.0,68.7
+1,14131,44.3,159,1.1,3.5,56.2
+2,6482,20.3,3494,53.9,76.0,43.2
+3,945,3.0,945,100.0,20.6,29.7
